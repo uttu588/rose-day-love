@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: radial-gradient(circle at top, #ff5f8a, #8b002f);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  color: white;
+}
+
+/* Main Box */
+.container {
+  text-align: center;
+  z-index: 10;
+}
+
+h1 {
+  font-size: 3rem;
+  text-shadow: 0 0 20px pink;
+}
+
+.subtitle {
+  font-size: 1.3rem;
+  margin: 10px 0 20px;
+}
+
+#name {
+  color: #ffe6eb;
+  font-weight: bold;
+}
+
+/* Photo */
+.photo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 15px 0;
+  border: 5px solid pink;
+  box-shadow: 0 0 30px rgba(255, 105, 180, 0.9);
+}
+
+/* Button */
+button {
+  padding: 16px 40px;
+  font-size: 1.3rem;
+  border: none;
+  border-radius: 40px;
+  background: linear-gradient(45deg, #ff0844, #ff416c);
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 0 25px rgba(255, 0, 80, 0.9);
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.15);
+}
+
+.hidden {
+  display: none;
+}
+
+/* Message */
+#message {
+  margin-top: 25px;
+  animation: fadeZoom 2s ease forwards;
+}
+
+.quote {
+  font-size: 1.3rem;
+  margin-top: 15px;
+  line-height: 1.8;
+  color: #fff0f5;
+}
+
+/* Animations */
+@keyframes fadeZoom {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Hearts */
+.heart {
+  position: absolute;
+  bottom: -50px;
+  animation: floatUp linear infinite;
+  filter: drop-shadow(0 0 12px red);
+}
+
+/* Roses */
+.rose {
+  position: absolute;
+  top: -50px;
+  animation: fallDown linear infinite;
+  filter: drop-shadow(0 0 12px pink);
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) scale(1.4);
+    opacity: 0;
+  }
+}
+
+@keyframes fallDown {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
